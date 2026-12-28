@@ -41,6 +41,7 @@ article.lift:not(.good):hover{border-radius:72px 4px 72px 4px!important;transfor
 .s13:hover>div:first-child:not(.s18){border-radius:72px 4px 72px 4px!important}
 .s30:hover .s31{border-radius:32px 4px 32px 4px}
 .s9:hover,.s26:hover{transform:translateX(10px)}
+.s26:hover,.s14:hover,.s8:hover,.s69:hover{color:#fff}
 .s1:hover,.s0:hover{transform:translateX(6px)}
 .s5:hover{background-size:100% 3px}
 .s30:hover .s33,.s13:hover h3,.good:hover h3 button{text-decoration-color:#F5BE3D}
