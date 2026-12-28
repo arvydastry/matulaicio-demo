@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gaminių parduotuvė – demo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Noto+Serif:wght@500;600;700&display=swap">
+<style>
+.s0{text-decoration:none;padding:11px 0;border-bottom:1px solid #A2CFB8}
+.s1{text-decoration:none;padding:9px 0}
+.s2{display:block}
+.s3{display:block;width:100%;height:100%;object-fit:cover}
+.s4{padding:16px 0;border-top:1px solid #A2CFB8}
+.s5{text-decoration:none;padding:12px 0}
+.s6{display:block;font-size:18px;text-decoration:underline;text-underline-offset:4px}
+.s7{display:block;font-family:'Noto Serif', Georgia, serif;font-size:30px;line-height:1.2;color:#F5BE3D}
+.s8{color:#ffffff;display:inline-block;padding:6px 0}
+.s9{display:block;text-decoration:none;padding:14px 0;border-top:1px solid rgba(23,48,57,.35)}
+.s10{background:#ffffff;border-radius:4px 32px 4px 32px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.s11{margin:0 0 4px;font-size:18px;font-weight:700}
+.s12{background:#A2CFB8;color:#173039;border-radius:4px 16px 4px 16px;padding:12px 16px;line-height:1.35}
+.s13{display:block;text-decoration:none}
+.s14{color:#ffffff;text-decoration:none;padding:10px 0}
+.s15{position:relative}
+.s16{background:none;border:0;padding:12px 0;font-weight:600;color:#20414B;display:flex;align-items:center;gap:6px}
+.s17{position:absolute;top:52px;left:-20px;background:#ffffff;border-radius:4px 28px 4px 28px;box-shadow:0 18px 50px rgba(23,48,57,.22);padding:16px 28px;display:flex;flex-direction:column;font-weight:500}
+.s18{aspect-ratio:1 / 1;overflow:hidden;border-radius:4px 48px 4px 48px;background:#F1F1EF}
+.s19{display:flex;justify-content:space-between;gap:16px;margin-top:16px;font-weight:600;line-height:1.35}
+.s20{white-space:nowrap;font-weight:700}
+.s21{margin:0 0 14px;font-size:20px;font-weight:700;color:#ffffff}
+.s22{background:#20414B;color:#ffffff}
+.s23{height:230px;overflow:hidden}
+.s24{padding:28px 32px 40px}
+.s25{margin:0 0 14px;font-family:'Noto Serif', Georgia, serif;font-weight:600;font-size:28px;line-height:1.2}
+.s26{display:block;color:#ffffff;text-decoration:none;padding:14px 0;border-top:1px solid rgba(255,255,255,.35)}
+.s27{margin:0;font-family:'Noto Serif', Georgia, serif;font-weight:600;font-size:clamp(30px, 3.200vw, 42px);line-height:1.15;color:#20414B}
+.s28{background:#F5BE3D;color:#173039;border-radius:4px 16px 4px 16px;padding:12px 16px;line-height:1.35}
+.s29{background:#20414B;color:#ffffff;border-radius:4px 16px 4px 16px;padding:12px 16px;line-height:1.35}
+.s30{display:grid;grid-template-columns:minmax(0, 36%) minmax(0, 1fr);gap:24px;align-items:center;text-decoration:none}
+.s31{aspect-ratio:4 / 3;overflow:hidden;border-radius:4px 32px 4px 32px;background:#E4F1EA}
+.s32{color:#47626B}
+.s33{margin:4px 0 0;font-size:20px;font-weight:700;line-height:1.3}
+.s34{border-top:2px solid #173039;padding:20px 0}
+.s35{margin:0 0 4px;font-size:21px;font-weight:700}
+.s36{text-underline-offset:5px}
+.s37{background:#F5BE3D;border-radius:4px 48px 4px 48px;padding:28px 32px 32px}
+.s38{margin:0 0 6px;font-size:17px;font-weight:500}
+.s39{font-size:22px;line-height:1.3;display:block}
+.s40{font-family:Figtree, 'Segoe UI', sans-serif;font-size:17px;line-height:1.55;color:#1C343C;background:#ffffff;overflow-x:clip}
+.s41{background:#173039;color:#ffffff;font-size:15px}
+.s42{max-width:1240px;margin:0 auto;padding:0 24px;min-height:44px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 28px}
+.s43{display:flex;flex-wrap:wrap;align-items:center;gap:0 28px}
+.s44{background:none;border:0;color:#ffffff;min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px}
+.s45{background:#ffffff;position:relative;z-index:5}
+.s46{max-width:1240px;margin:0 auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.s47{flex:none;display:block}
+.s48{display:block;width:190px;height:auto}
+.s49{display:flex;align-items:center;gap:22px;font-size:16px;font-weight:600;white-space:nowrap}
+.s50{text-decoration:none;background:#F5BE3D;color:#173039;padding:11px 22px;border-radius:4px 18px 4px 18px}
+.s51{padding:10px 0;display:flex}
+.s52{align-items:center;min-height:48px;padding:0 22px;border:0;background:#20414B;color:#ffffff;font-weight:600;border-radius:4px 18px 4px 18px}
+.s53{background:#E4F1EA;padding:16px 24px 28px;display:grid;grid-template-columns:repeat(auto-fit, minmax(min(240px, 100%), 1fr));gap:0 32px;font-weight:600}
+.s54{margin:0;font-family:'Noto Serif', Georgia, serif;font-weight:600;font-size:clamp(34px, 4.100vw, 56px);line-height:1.12;text-wrap:balance}
+.s55{margin:24px 0 0;font-size:20px;line-height:1.5;max-width:32em;color:#E4F1EA}
+.s56{display:grid;grid-template-columns:repeat(auto-fit, minmax(min(320px, 100%), 1fr));gap:24px}
+.s57{max-width:1240px;margin:0 auto;padding:88px 24px}
+.s58{font-weight:700;text-underline-offset:5px;padding:10px 0}
+.s59{flex:1 1 520px;min-width:0}
+.s60{display:block;margin-bottom:14px}
+.s61{background:#A2CFB8}
+.s62{background:#173039;color:#E4F1EA}
+.s63{max-width:1240px;margin:0 auto;padding:72px 24px 32px}
+.s64{display:grid;grid-template-columns:repeat(auto-fit, minmax(min(260px, 100%), 1fr));gap:40px 48px}
+.s65{filter:brightness(0) invert(1);display:block;width:230px;height:auto}
+.s66{margin:24px 0 0}
+.s67{margin:8px 0 0}
+.s68{margin-top:56px;padding-top:20px;border-top:1px solid #47626B;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;font-size:15px}
+.s69{color:#ffffff}
+.s70{padding:8px 0}
+.s71{margin:56px 0 16px;font-family:'Noto Serif', Georgia, serif;font-weight:600;font-size:clamp(26px, 2.600vw, 34px);line-height:1.2;color:#20414B}
+.s72{margin:0 0 16px;max-width:40em;font-size:18px}
+.s73{display:inline-block;padding:8px 0;font-weight:700}
+.s74{display:inline-block;padding:8px 0;overflow-wrap:anywhere}
+.s75{background:#ffffff;border-radius:4px 40px 4px 40px;padding:26px 30px;text-decoration:none}
+.s76{display:block;font-size:20px;text-decoration:underline;text-underline-offset:4px}
+body{margin:0}
+[hidden]{display:none!important}
+.demo{position:fixed;left:16px;bottom:16px;z-index:9;background:#173039;color:#fff;font:600 14px Figtree,sans-serif;padding:8px 16px;border-radius:4px 14px 4px 14px;border:1px solid #A2CFB8}
+html{scroll-behavior:smooth}
+a{color:#20414B}a:hover{color:#0f262d}
+button{font:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid #F5BE3D;outline-offset:3px}
+.menu-btn{display:none}
+.lift img{transition:transform .5s}.lift:hover img{transform:scale(1.04)}
+@media(max-width:1300px){.nav{display:none}.menu-btn{display:inline-flex}.strip-extra{display:none}}
+@media(max-width:760px){.hero-photo{margin-right:0!important;border-radius:120px 0 120px 0!important}.tree{display:none}.pad{padding-top:56px!important;padding-bottom:56px!important}.day{flex-direction:row!important;flex-wrap:wrap;padding:18px!important}.day h3{width:100%}.day div{flex:1 1 100px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.lift img{transition:none}}
+.cartb{margin-left:auto;position:relative;display:flex;align-items:center;gap:8px;min-height:48px;padding:0;background:none;border:0;color:#20414B;font-weight:600}
+.cartb b{background:#F5BE3D;color:#173039;min-width:26px;height:26px;border-radius:13px;display:grid;place-items:center;font-size:15px}
+[aria-current=page]{box-shadow:0 3px #F5BE3D}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.ser{margin:0;font-family:'Noto Serif', Georgia, serif;font-weight:600;line-height:1.15;color:#20414B}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:0;background:#20414B;color:#fff;font-weight:700;text-decoration:none;border-radius:4px 18px 4px 18px}
+.btn:hover{background:#173039;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips button{min-height:46px;padding:0 18px;border:2px solid #A2CFB8;background:#fff;color:#1C343C;font-weight:600;border-radius:4px 16px 4px 16px}
+.chips button[aria-pressed=true]{background:#20414B;border-color:#20414B;color:#fff}
+.goods{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,44%),1fr));gap:44px 24px;margin-top:36px}
+.good{display:flex;flex-direction:column}
+.pic{display:block;width:100%;padding:0;border:0;aspect-ratio:1;overflow:hidden;border-radius:4px 48px 4px 48px;background:#F1F1EF}
+.good h3{margin:16px 0 0;font-size:19px;line-height:1.3}
+.good h3 button{padding:0;border:0;background:none;color:#1C343C;font-weight:700;text-align:left}
+.good p{margin:4px 0 16px;color:#47626B;font-size:16px;line-height:1.4}
+.buy{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.buy strong{font-size:21px}
+.buy .btn{padding:0 18px}
+dialog{border:0;padding:0;color:#1C343C;background:#fff;max-width:none;max-height:none}
+dialog::backdrop{background:rgba(23,48,57,.6)}
+.x{width:48px;height:48px;border:0;background:#fff;color:#20414B;font-size:30px;line-height:1;border-radius:4px 16px 4px 16px}
+#item{width:min(920px,100vw - 32px);max-height:calc(100dvh - 32px);overflow:auto;border-radius:4px 72px 4px 48px}
+.det{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr))}
+.det img{display:block;width:100%;height:100%;min-height:280px;max-height:560px;object-fit:cover}
+.info{padding:28px 36px 40px}
+.info .x{float:right;margin:-10px -18px 0 10px}
+.sw{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 22px}
+.sw label{cursor:pointer}
+.sw input{position:absolute;opacity:0}
+.sw span{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;border:2px solid #A2CFB8;border-radius:4px 14px 4px 14px}
+.sw i{width:20px;height:20px;border-radius:50%;border:1px solid #47626B}
+.sw input:checked+span{border-color:#20414B;box-shadow:inset 0 0 0 1px #20414B;font-weight:700}
+.sw input:focus-visible+span{outline:3px solid #F5BE3D;outline-offset:3px}
+#cart{width:min(440px,100vw);height:100dvh;margin:0 0 0 auto}
+#cart[open]{display:flex;flex-direction:column}
+.chead,.cfoot{padding:20px 24px;display:flex;align-items:center;justify-content:space-between}
+.cfoot{display:block;background:#E4F1EA}
+.rows{flex:1;overflow:auto;padding:0 24px}
+.row{display:grid;grid-template-columns:76px 1fr auto;gap:14px;padding:16px 0;border-top:1px solid #A2CFB8;line-height:1.35}
+.row img{width:76px;height:76px;object-fit:cover;border-radius:4px 16px 4px 16px}
+.qty{display:flex;align-items:center;gap:4px;margin-top:8px}
+.qty button{width:44px;height:44px;border:1px solid #A2CFB8;background:#fff;font-size:20px;border-radius:4px 12px 4px 12px}
+.qty span{min-width:30px;text-align:center;font-weight:700}
+@media(min-width:761px){.s46{gap:18px}.s49{gap:16px}}
+@media(max-width:760px){.chips{flex-wrap:nowrap;overflow-x:auto;margin:0 -24px;padding:4px 24px 10px}.chips button{flex:none}.phero{min-height:260px!important}.goods{gap:36px 16px}.buy .btn{width:100%;padding:0 8px}}
+@media(max-width:480px){.s46{gap:10px}.s48{width:42vw;max-width:190px}.s52{padding:0 16px}.info{padding:24px 24px 32px}}
+</style>
+</head>
+<body>
+<div class="s40">
+<div class="s41">
+<div class="s42">
+<div class="s43">
+<a class="s14" href="tel:+37061617473">+370 616 17473</a>
+<a class="strip-extra s14" href="mailto:info@matulaiciosc.lt">info@matulaiciosc.lt</a>
+<span class="strip-extra">Biuras dirba I–V 9.00–18.00</span>
+</div>
+<button class="s44" id="big" aria-pressed="false">Didinti tekstą</button>
+</div>
+</div>
+<header class="s45">
+<div class="s46">
+<a class="s47" href="index.html"><img class="s48" src="https://matulaiciosc.lt/wp-content/uploads/2024/12/Matulaicio-SC-logo.png" alt="Pal. J. Matulaičio socialinis centras"></a>
+<nav class="nav" aria-label="Pagrindinis meniu">
+<div class="s49">
+<a class="s5" href="index.html#naujienos">Naujienos</a>
+<div class="s15">
+<button class="s16" data-t="about" aria-controls="about" aria-expanded="false">Apie mus <svg width="11" height="7" viewBox="0 0 11 7" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 1l4.500 4.500L10 1"></path></svg></button>
+<div class="s17" id="about" hidden>
+<a class="s1" href="index.html#istorija">Misija, tikslai, istorija</a>
+<a class="s1" target="_blank" rel="noopener" href="https://matulaiciosc.lt/struktura/">Struktūra</a>
+<a class="s1" target="_blank" rel="noopener" href="https://matulaiciosc.lt/projektai/">Projektai</a>
+<a class="s1" target="_blank" rel="noopener" href="https://matulaiciosc.lt/darbuotojai/">Darbuotojai</a>
+<a class="s1" target="_blank" rel="noopener" href="https://matulaiciosc.lt/bendradarbiavimas-ir-naryste/">Bendradarbiavimas ir narystė</a>
+<a class="s1" target="_blank" rel="noopener" href="https://matulaiciosc.lt/ataskaitos/">Ataskaitos</a>
+<a class="s1" target="_blank" rel="noopener" href="https://matulaiciosc.lt/dokumentai/">Dokumentai</a>
+</div>
+</div>
+<a class="s5" href="index.html#mokymai">Mokymai specialistams</a>
+<div class="s15">
+<button class="s16" data-t="help" aria-controls="help" aria-expanded="false">Galimybės prisidėti <svg width="11" height="7" viewBox="0 0 11 7" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 1l4.500 4.500L10 1"></path></svg></button>
+<div class="s17" id="help" hidden>
+<a class="s1" href="index.html#prisideti">Savanorystė ir praktika</a>
+<a class="s1" href="index.html#prisideti">Parama</a>
+<a class="s1" href="index.html#prisideti">1,2 proc.</a>
+</div>
+</div>
+<a class="s5" aria-current="page" href="parduotuve.html">Gaminių parduotuvė</a>
+<a class="s5" href="#kontaktai">Kontaktai</a>
+<a class="s50" href="index.html#prisideti">Parama</a>
+</div>
+</nav>
+<button class="cartb" id="cartb"><svg width="22" height="24" viewBox="0 0 22 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 8h18v13a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"></path><path d="M7 11V6a4 4 0 0 1 8 0v5"></path></svg><b id="cnt">0</b></button>
+<button class="menu-btn s52" data-t="menu" aria-controls="menu" aria-expanded="false">Meniu</button>
+</div>
+<nav class="s53" id="menu" hidden aria-label="Mobilusis meniu">
+<a class="s0" href="index.html#naujienos">Naujienos</a>
+<a class="s0" href="index.html#istorija">Misija, tikslai, istorija</a>
+<a class="s0" target="_blank" rel="noopener" href="https://matulaiciosc.lt/struktura/">Struktūra</a>
+<a class="s0" target="_blank" rel="noopener" href="https://matulaiciosc.lt/projektai/">Projektai</a>
+<a class="s0" target="_blank" rel="noopener" href="https://matulaiciosc.lt/darbuotojai/">Darbuotojai</a>
+<a class="s0" target="_blank" rel="noopener" href="https://matulaiciosc.lt/bendradarbiavimas-ir-naryste/">Bendradarbiavimas ir narystė</a>
+<a class="s0" target="_blank" rel="noopener" href="https://matulaiciosc.lt/ataskaitos/">Ataskaitos</a>
+<a class="s0" target="_blank" rel="noopener" href="https://matulaiciosc.lt/dokumentai/">Dokumentai</a>
+<a class="s0" href="index.html#mokymai">Mokymai specialistams</a>
+<a class="s0" href="index.html#prisideti">Savanorystė ir praktika</a>
+<a class="s0" href="index.html#prisideti">Parama</a>
+<a class="s0" href="index.html#prisideti">1,2 proc.</a>
+<a class="s0" aria-current="page" href="parduotuve.html">Gaminių parduotuvė</a>
+<a class="s0" href="#kontaktai">Kontaktai</a>
+</nav>
+</header>
+<section style="background:#F5BE3D">
+<div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(min(440px, 100%), 1fr));align-items:center;gap:8px 56px;padding:0 24px 0 max(24px, calc((100% - 1240px) / 2))">
+<div style="padding:44px 0 52px">
+<nav aria-label="Kelias" style="display:flex;gap:12px;margin-bottom:16px"><a href="index.html" style="padding:8px 0">Pradžia</a><span class="s70" aria-hidden="true">/</span><span class="s70">Gaminių parduotuvė</span></nav>
+<h1 class="ser" style="font-size:clamp(34px, 4.1vw, 56px);color:#173039;text-wrap:balance">Žvakės, drabužiai ir atvirlaiškiai iš socialinių dirbtuvių</h1>
+<p style="margin:22px 0 0;font-size:20px;line-height:1.5;max-width:32em">Juos kuria žmonės su intelekto sutrikimais kartu su darbuotojais ir asistentais. Pirkdami padedate jiems savarankiškai užsidirbti.</p>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;margin-top:30px"><a class="btn" href="#gaminiai">Rinktis gaminius</a><a target="_blank" rel="noopener" href="https://matulaiciosc.lt/wp-content/uploads/2026/11/2026_Socialiniu-dirbtuviu-gaminiu-katalogas.pdf" style="font-weight:700;text-underline-offset:5px;padding:10px 0">2026 m. katalogas (PDF)</a></div>
+</div>
+<div class="hero-photo phero" style="align-self:stretch;margin:0 -24px -56px 0;min-height:360px;border-radius:220px 0 220px 0;overflow:hidden;position:relative"><img src="https://matulaiciosc.lt/wp-content/uploads/2025/01/20241112_125413.jpg" alt="Šešios rožės formos bičių vaško žvakės ant medinio padėklo" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
+</div>
+</section>
+<section id="gaminiai" class="wrap" style="padding-top:104px;padding-bottom:88px">
+<div style="display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 32px;margin-bottom:24px">
+<h2 class="ser" style="font-size:clamp(30px, 3.2vw, 42px)">Gaminiai</h2>
+<label style="display:flex;align-items:center;gap:12px">Rikiuoti <select id="sort" style="font:inherit;font-size:16px;min-height:46px;padding:0 12px;border:2px solid #A2CFB8;background:#fff;color:#1C343C;border-radius:4px 16px 4px 16px"><option value="">pagal pavadinimą</option><option value="1">nuo pigiausių</option><option value="-1">nuo brangiausių</option></select></label>
+</div>
+<div class="chips" id="chips" role="group" aria-label="Kategorijos"></div>
+<div class="goods" id="goods"></div>
+</section>
+<section style="background:#20414B;color:#fff">
+<div class="wrap" style="padding-top:80px;padding-bottom:88px">
+<h2 class="ser" style="font-size:clamp(30px, 3.2vw, 42px);color:#fff">Kas piešia ant drabužių</h2>
+<p style="margin:16px 0 36px;font-size:19px;max-width:38em;color:#E4F1EA">Ant džemperių ir marškinėlių – socialinių dirbtuvių dalyvių piešiniai.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(min(300px, 100%), 1fr));gap:32px 24px" id="authors"></div>
+</div>
+</section>
+<section style="background:#E4F1EA">
+<div class="wrap" style="padding-top:72px;padding-bottom:80px">
+<h2 class="ser" style="font-size:clamp(26px, 2.6vw, 34px);margin-bottom:28px">Prieš užsakant</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(min(300px, 100%), 1fr));gap:28px 48px">
+<div><h3 style="margin:0 0 6px;font-size:20px">Pagaminimo laikas</h3>Žvakes pagaminame per 3 darbo dienas, drabužius – paprastai per 14 dienų. Prieš Kalėdas gali prireikti daugiau laiko.</div>
+<div><h3 style="margin:0 0 6px;font-size:20px">Drabužių dydžiai</h3>Dydžiai „unisex“, todėl gali skirtis nuo to, ką įprastai nešiojate. Prieš užsakydami pasitarkite su mumis.</div>
+<div><h3 style="margin:0 0 6px;font-size:20px">Dovanų rinkiniai</h3>Pagal užsakymą sudarome ir supakuojame žvakių rinkinius. Rašykite <a href="mailto:info@matulaiciosc.lt">info@matulaiciosc.lt</a>.</div>
+</div>
+</div>
+</section>
+<dialog id="item" aria-labelledby="iname"></dialog>
+<dialog id="cart" aria-labelledby="cname"><div class="chead"><h2 class="ser" id="cname" style="font-size:26px">Krepšelis</h2><button class="x" data-x aria-label="Uždaryti krepšelį">×</button></div><div class="rows" id="rows"></div><div class="cfoot" id="cfoot"></div></dialog>
+<footer class="s62" id="kontaktai">
+<div class="s63">
+<div class="s64">
+<div>
+<img class="s65" src="https://matulaiciosc.lt/wp-content/uploads/2024/12/Matulaicio-SC-logo.png" alt="Pal. J. Matulaičio socialinis centras">
+<p class="s66">Teikiame socialinę pagalbą, rūpinamės žmonių orumo išsaugojimu ir jų teisių gynimu.</p>
+</div>
+<div>
+<h2 class="s21">Kontaktai</h2>
+J. Matulaičio a. 3, LT-05111 Vilnius<br>
+<a class="s8" href="tel:+37052461772">+370 5 246 1772</a><br>
+<a class="s8" href="tel:+37061617473">+370 616 17473</a><br>
+<a class="s8" href="mailto:info@matulaiciosc.lt">info@matulaiciosc.lt</a>
+<p class="s67">Biuro darbo laikas: I–V 9.00–18.00</p>
+</div>
+<div>
+<h2 class="s21">Rekvizitai</h2>
+Įmonės kodas 225014650<br>
+LT62 7044 0600 0141 7219<br>
+AB SEB bankas, banko kodas 70440<br>
+BIC (SWIFT) CBVILT2X
+</div>
+</div>
+<div class="s68"><span>© 2026 Matulaiciosc.lt</span><a class="s69" href="#kontaktai">Privatumo politika</a></div>
+</div>
+</footer>
+</div>
+<div class="demo">Demo versija</div>
+<script>
+document.querySelectorAll('[data-t]').forEach(function(b){b.onclick=function(){
+var id=b.dataset.t,open=document.getElementById(id).hidden;
+document.querySelectorAll('[data-t]').forEach(function(x){document.getElementById(x.dataset.t).hidden=true;x.setAttribute('aria-expanded','false');if(x.dataset.t=='menu')x.textContent='Meniu'});
+if(open){document.getElementById(id).hidden=false;b.setAttribute('aria-expanded','true');if(id=='menu')b.textContent='Uždaryti'}}});
+document.querySelectorAll('#about a,#help a,#menu a').forEach(function(a){a.addEventListener('click',function(){var t=document.querySelector('[data-t][aria-expanded=true]');if(t)t.click()})});
+var g=document.getElementById('big');g.onclick=function(){var on=g.getAttribute('aria-pressed')!='true';document.body.style.zoom=on?1.15:1;g.setAttribute('aria-pressed',on);g.textContent=on?'Įprastas tekstas':'Didinti tekstą'};
+var c=document.getElementById('copy');if(c)c.onclick=function(){navigator.clipboard.writeText('LT627044060001417219').then(function(){c.textContent='Sąskaita nukopijuota'})};
+</script>
+<script>
+{
+const UPL='https://matulaiciosc.lt/wp-content/uploads/',C={b:'Bičių vaško žvakės',r:'Žvakių rinkiniai',s:'Sojų vaško žvakės',d:'Džemperiai',m:'Marškinėliai',p:'Prijuostės',a:'Popieriaus gaminiai'};
+const W='Medvilnės ir popieriaus gijų dagtis.',B='Perdirbto bičių vaško žvakė. Dega iki 8 val. '+W,R='Šešios perdirbto bičių vaško žvakės. Kiekviena dega apie 2–3 val. '+W+' Padėkliukas į kainą neįskaičiuotas.';
+const K='„Šiandien aš švenčiu“ – visiems, kurie švenčia gimtadienį, vardadienį arba tiesiog šią dieną.',Z='Socialinių dirbtuvių dalyvio Kazimiero piešinys. „Žmogų“ jis piešia ir tobulina jau daugiau kaip 20 metų.';
+const H={Juoda:'#161616',Raudona:'#c4212b','Tamsiai pilka':'#4a4d50','Tamsiai žalia':'#1d4030','Šviesiai pilka':'#d5d6d5',Balta:'#ffffff'};
+const G=[
+['Atvirlaiškių kiekvienai progai rinkinys',12,'a','2025/11/65af8ce6-fce6-4840-9df4-e804a51abadf_kor.jpg','12 atvirlaiškių dėžutėje','Dvylika atvirlaiškių skirtingoms progoms su socialinių dirbtuvių dalyvių piešiniais. Kūrybinį procesą kuruoja menininkė Gabrielė Gervickaitė.'],
+['Bliuzonas su „Žmogum“',35,'d','2024/12/IMG_4352-1.webp','4 spalvos',Z,'Juoda,Raudona,Tamsiai pilka,Tamsiai žalia'],
+['Burbulinė žvakė, cilindrinė',4,'b','2025/05/jpeg-optimizer_1.jpg','Dega iki 8 val.',B],
+['Burbulinė žvakė, kubas',4,'b','2025/05/1.jpg','Dega iki 8 val.',B],
+['Cilindrinė žvakė',4,'b','2025/05/1-1.jpg','Dega iki 8 val.',B],
+['Džemperis „Karūna – šiandien aš švenčiu“',35,'d','2025/11/siandien-as-svenciu.png','2 spalvos',K,'Juoda,Šviesiai pilka'],
+['Džemperis „Zuikis“',35,'d','2025/05/image00081.jpeg','2 spalvos','Greitas, smalsus, kartais nerūpestingas zuikis – dirbtuvių dalyvio Dominyko piešinys. Džemperis be gobtuvo ir kišenių.','Juoda,Raudona'],
+['Džemperis „Žuvis“',35,'d','2025/05/Zuvis.png','3 spalvos','„Žuvis ieško gilumos, žmogus – gerumos.“ Džemperis su dirbtuvių piešiniu.','Juoda,Raudona,Šviesiai pilka'],
+['Lininė prijuostė',30,'p','2025/11/IMG_1529kor-1.jpeg','Su „Žuvies“ piešiniu','Lininė prijuostė su socialinių dirbtuvių dalyvio piešiniu – dovana mėgstantiems darbuotis virtuvėje. Jei neturime vietoje, pagaminame per 14 dienų.'],
+['Marškinėliai „Bitė“',20,'m','2026/02/bite-1.png','Piešė Inga','Marškinėliai vasarai pasitikti ir jos jausmui išlaikyti ištisus metus. Piešinio autorė – Inga.'],
+['Marškinėliai „Boružė“',20,'m','2026/02/boruze-1.png','Piešė Dominykas','Marškinėliai vasarai pasitikti ir jos jausmui išlaikyti ištisus metus. Piešinio autorius – Dominykas.'],
+['Marškinėliai „Karūna – šiandien aš švenčiu“',20,'m','2025/05/Untitled-de.png','2 spalvos',K+' Trumpomis rankovėmis.','Balta,Juoda'],
+['Marškinėliai „Žmogus“',20,'m','2026/06/11-4x5-1.jpg','Piešė Kazimieras',Z],
+['Rinkinys „Aviliukas“',12,'r','2025/01/3_.jpg','6 žvakės',R],
+['Rinkinys „Kiaušinukai“',18,'r','2025/05/1-4.jpg','6 žvakės',R+' Tinka Velykų stalui ir vaikų šventėms.'],
+['Rinkinys „Kiškučiai“',18,'r','2025/05/1-3.jpg','6 žvakės',R+' Tinka Velykų stalui ir vaikų šventėms.'],
+['Rinkinys „Rožytė“',12,'r','2025/01/20241112_125413.jpg','6 žvakės',R],
+['Šešiakampė žvakė',5,'b','2025/05/1-2.jpg','Dega iki 8 val.',B],
+['Skirtingų formų žvakių rinkinys',14,'r','2025/01/Untitled.png','3 žvakės','Trys perdirbto bičių vaško žvakės. Dega apie 9–14 val. '+W+' Padėkliukas į kainą neįskaičiuotas.'],
+['Sojų vaško žvakė metaliniame indelyje',5,'s','2025/01/20251105_112314kor_resized.jpg','100 ml, dega apie 19 val.','Natūralaus sojų vaško žvakė 100 ml inde. Dega apie 19 val. '+W+' Pristatome supakuotą dėžutėje.'],
+['Sojų vaško žvakė stikliniame indelyje',12,'s','2025/01/C5DE84CC-9BCF-45FE-9404-07A6AA4146A2.jpg','Dega apie 19 val.','Natūralaus sojų vaško žvakė stikliniame indelyje su mediniu dagčiu. Dega apie 19 val.'],
+['Žvakė „Koriukas“',3,'b','2025/05/20241112_130030.jpg','Dega iki 8 val.',B]
+].map((g,i)=>({i,n:g[0],p:g[1],c:g[2],img:UPL+g[3].replace(/\.(\w+)$/,'-500x500.$1'),m:g[4],t:g[5],v:g[6]?g[6].split(','):0}));
+const $=s=>document.querySelector(s),shop=$('#goods'),item=$('#item'),cart=$('#cart');
+let cat='',list=[];
+try{list=JSON.parse(sessionStorage.getItem('krepselis'))||[]}catch(e){}
+const img=(g,a)=>'<img class="s3" loading="lazy" src="'+g.img+'" alt="'+(a?g.n:'')+'">';
+const draw=()=>{
+const s=+$('#sort').value,l=G.filter(g=>!cat||g.c==cat);if(s)l.sort((a,b)=>(a.p-b.p)*s||a.i-b.i);
+$('#chips').innerHTML=[['','Visi']].concat(Object.entries(C)).map(([k,n])=>'<button data-c="'+k+'" aria-pressed="'+(k==cat)+'">'+n+' ('+G.filter(g=>!k||g.c==k).length+')</button>').join('');
+shop.innerHTML=l.map(g=>'<article class="good lift"><button class="pic" data-i="'+g.i+'" tabindex="-1" aria-hidden="true">'+img(g)+'</button><h3><button data-i="'+g.i+'">'+g.n+'</button></h3><p>'+g.m+'</p><div class="buy"><strong>'+g.p+' €</strong><button class="btn" '+(g.v?'data-i':'data-add')+'="'+g.i+'" aria-label="'+(g.v?'Rinktis spalvą: ':'Į krepšelį: ')+g.n+'">'+(g.v?'Rinktis spalvą':'Į krepšelį')+'</button></div></article>').join('')};
+const save=()=>{
+try{sessionStorage.setItem('krepselis',JSON.stringify(list))}catch(e){}
+const n=list.reduce((a,x)=>a+x.q,0),sum=list.reduce((a,x)=>a+x.q*G[x.i].p,0);
+$('#cnt').textContent=n;$('#cartb').setAttribute('aria-label','Krepšelis, prekių: '+n);
+$('#rows').innerHTML=list.map((x,k)=>{const g=G[x.i];return '<div class="row"><img src="'+g.img+'" alt=""><div><strong>'+g.n+'</strong>'+(x.v?'<br>'+x.v:'')+'<div class="qty"><button data-q="-1" data-k="'+k+'" aria-label="Mažiau">−</button><span>'+x.q+'</span><button data-q="1" data-k="'+k+'" aria-label="Daugiau">+</button></div></div><strong>'+x.q*g.p+' €</strong></div>'}).join('')||'<p>Krepšelis tuščias. Pasirinkite gaminį ir paspauskite „Į krepšelį“.</p>';
+$('#cfoot').innerHTML=n?'<div style="display:flex;justify-content:space-between;font-size:21px;font-weight:700;margin-bottom:14px"><span>Iš viso</span><span>'+sum+' €</span></div><button class="btn" id="pay" style="width:100%">Užsakyti</button><p id="note" role="status" style="margin:12px 0 0"></p>':'<button class="btn" data-x style="width:100%">Grįžti į parduotuvę</button>'};
+const add=(i,v,b)=>{const x=list.find(x=>x.i==i&&x.v==v);x?x.q++:list.push({i,v,q:1});save();if(b){const t=b.textContent;b.textContent='Įdėta';setTimeout(()=>b.textContent=t,1200)}};
+const show=i=>{const g=G[i],cl='dm'.includes(g.c);
+item.innerHTML='<div class="det"><img src="'+g.img+'" alt="'+g.n+'"><div class="info"><button class="x" data-x aria-label="Uždaryti">×</button><h2 class="ser" id="iname" style="font-size:28px">'+g.n+'</h2><p style="font-size:26px;font-weight:700;margin:12px 0">'+g.p+' €</p><p>'+g.t+'</p>'+(cl?'<p>Pagaminame paprastai per 14 dienų. Dėl dydžio prieš užsakydami pasitarkite su mumis.</p>':'brs'.includes(g.c)?'<p>Pagaminame per 3 darbo dienas.</p>':'')+(g.v?'<strong>Spalva</strong><div class="sw">'+g.v.map((v,k)=>'<label><input type="radio" name="sp" value="'+v+'"'+(k?'':' checked')+'><span><i style="background:'+H[v]+'"></i>'+v+'</span></label>').join('')+'</div>':'')+'<button class="btn" data-put="'+i+'">Į krepšelį</button></div></div>';
+item.showModal()};
+document.addEventListener('click',e=>{
+if(e.target==item||e.target==cart)return e.target.close();
+const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+if('x' in d)b.closest('dialog').close();
+else if('c' in d){cat=d.c;draw();$('#chips [aria-pressed=true]').focus()}
+else if('i' in d)show(+d.i);
+else if('add' in d)add(+d.add,'',b);
+else if('put' in d){const c=$('[name=sp]:checked');add(+d.put,c?c.value:'');item.close();cart.showModal()}
+else if('q' in d){const x=list[d.k];x.q+=+d.q;if(!x.q)list.splice(d.k,1);save()}
+else if(b.id=='cartb')cart.showModal();
+else if(b.id=='pay')$('#note').textContent='Čia demo versija – užsakymas nepateikiamas. Tikroje svetainėje atsidarys apmokėjimo puslapis.'});
+$('#sort').onchange=draw;
+$('#authors').innerHTML=[[12,'Kazimieras','„Žmogų“ piešia jau daugiau kaip 20 metų ir vis papildo naujomis detalėmis.'],[6,'Dominykas','Nupiešė greitą ir smalsų „Zuikį“ bei „Boružę“.'],[9,'Inga','Sukūrė „Bitę“ – vasarai pasitikti ir jos jausmui išlaikyti ištisus metus.']].map(a=>'<div><button class="pic" data-i="'+a[0]+'" aria-label="'+G[a[0]].n+'">'+img(G[a[0]])+'</button><h3 class="ser" style="font-size:24px;color:#F5BE3D;margin:18px 0 6px">'+a[1]+'</h3>'+a[2]+'</div>').join('');
+draw();save();if(location.hash=='#krepselis')cart.showModal()
+}
+</script>
+</body>
+</html>
